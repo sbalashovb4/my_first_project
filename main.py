@@ -109,7 +109,7 @@ while running:
             y_1 += 20
             y_2 += 20
 
-        draw.circle(window, (0,0,0), (250, 350), 100, 3)
+        draw.circle(window, (0,0,0), (350, 250), 100, 3)
 
         if Ball.rect.x < 0 :
             Ball.rect.x = randint(100, 400)
@@ -118,7 +118,7 @@ while running:
             window.blit(txt_count_2, (300, 20))
             if count_2 >= 3:
                 window.blit(txt_1, (200, 300))
-                finish = False
+                running = False
             
             
 
@@ -129,7 +129,7 @@ while running:
             window.blit(txt_count_1, (400, 20))
             if count_1 >= 3:
                 window.blit(txt_2, (200, 300))
-                finish = False
+                running = False
 
 
 
@@ -137,6 +137,10 @@ while running:
     display.update()
 display.update()
 sleep(2)
+
+
+
+
 
 
 
